@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "custom-moon-phases",
+  "version": "${version}",
+  "depends": {
+    "fishmodloader": ">=3.4.2",
+    "rusted_iron_core": ">=1.5.0",
+    "many-lib": ">=2.3.0"
+  },
+  "environment": "*",
+  "name": "Custom Moon Phases",
+  "description": "Configurable special moon schedules for MITE.",
+  "authors": [
+    "Inf1nlty"
+  ],
+  "license": "LGPL-3.0",
+  "entrypoints": {
+    "main": [
+      "com.inf1nlty.custommoonphases.CustomMoonPhasesMod"
+    ],
+    "modmenu": [
+      "com.inf1nlty.custommoonphases.compat.ModMenuImpl"
+    ]
+  },
+  "mixins": [
+    "custom-moon-phases.mixins.json"
+  ]
+}

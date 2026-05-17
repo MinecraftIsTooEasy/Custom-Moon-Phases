@@ -1,0 +1,32 @@
+config.tab.custommoonphases.general=General
+config.tab.custommoonphases.blueMoon=Blue Moon
+config.tab.custommoonphases.bloodMoon=Blood Moon
+config.tab.custommoonphases.harvestMoon=Harvest Moon
+
+config.name.custommoonphases.enableCustomSchedule=Enable custom schedule
+config.name.custommoonphases.bloodMoon.enabled=Enable Blood Moon
+config.name.custommoonphases.bloodMoon.intervalDays=Blood Moon interval
+config.name.custommoonphases.bloodMoon.firstDay=Blood Moon first day
+config.name.custommoonphases.bloodMoon.priority=Blood Moon priority
+config.name.custommoonphases.blueMoon.enabled=Enable Blue Moon
+config.name.custommoonphases.blueMoon.intervalDays=Blue Moon interval
+config.name.custommoonphases.blueMoon.firstDay=Blue Moon first day
+config.name.custommoonphases.blueMoon.priority=Blue Moon priority
+config.name.custommoonphases.harvestMoon.enabled=Enable Harvest Moon
+config.name.custommoonphases.harvestMoon.intervalDays=Harvest Moon interval
+config.name.custommoonphases.harvestMoon.firstDay=Harvest Moon first day
+config.name.custommoonphases.harvestMoon.priority=Harvest Moon priority
+
+config.comment.custommoonphases.enableCustomSchedule=Toggle the custom moon schedule system.
+config.comment.custommoonphases.bloodMoon.enabled=Control whether Blood Moon can be scheduled.
+config.comment.custommoonphases.bloodMoon.intervalDays=How many in-game days between Blood Moons.
+config.comment.custommoonphases.bloodMoon.firstDay=The first in-game day that can be a Blood Moon.
+config.comment.custommoonphases.bloodMoon.priority=Higher priority wins when multiple moons overlap.
+config.comment.custommoonphases.blueMoon.enabled=Control whether Blue Moon can be scheduled.
+config.comment.custommoonphases.blueMoon.intervalDays=How many in-game days between Blue Moons.
+config.comment.custommoonphases.blueMoon.firstDay=The first in-game day that can be a Blue Moon.
+config.comment.custommoonphases.blueMoon.priority=Higher priority wins when multiple moons overlap.
+config.comment.custommoonphases.harvestMoon.enabled=Control whether Harvest Moon can be scheduled.
+config.comment.custommoonphases.harvestMoon.intervalDays=How many in-game days between Harvest Moons.
+config.comment.custommoonphases.harvestMoon.firstDay=The first in-game day that can be a Harvest Moon.
+config.comment.custommoonphases.harvestMoon.priority=Higher priority wins when multiple moons overlap.
