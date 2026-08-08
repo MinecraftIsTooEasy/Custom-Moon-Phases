@@ -11,5 +11,8 @@
   },
   "mixins": [
     "WorldMoonPhaseMixin"
-  ]
+  ],
+  "overwrites": {
+    "requireAnnotations": true
+  }
 }
